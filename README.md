@@ -1,7 +1,7 @@
 # Simple TODO list
 
 Course project for "Software development and maintenance lifecycle".
-A simple TODO list app (window + command line) written in Python. It uses SQLite and has no external dependencies.
+A command line TODO list written in Python. It uses SQLite and has no external dependencies.
 
 ## Requirements
 
